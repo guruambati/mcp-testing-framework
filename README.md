@@ -142,7 +142,7 @@ tests/test_mcp_combined.py::TestServerClientInteraction::test_initialize_returns
 
 ---
 
-## Interview Talking Points
+## Design Q&A
 
 **"What is MCP and why does it need testing?"**
 > MCP is a JSON-RPC 2.0 based protocol that standardises how LLMs call tools.
